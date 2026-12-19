@@ -12,3 +12,4 @@ resources:
   limits: {memory: 2Gi}
 podMonitoring:
   enabled: true
+
